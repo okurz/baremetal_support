@@ -11,7 +11,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "ruff>=0.15",
+    "ruff==0.17.6",
     "ty>=0.0.26",
     "pytest>=4.3.1",
     "pytest-cov>=2.6.1",
@@ -25,7 +25,7 @@ preview = true
 [tool.ruff.lint]
 extend-select = [
     "E", "F", "D", "Q", "PL",
-    "debugger", "T2", "TD", "W", "I", "ERA", "B", "SIM", "C4", "T10", "FIX",
+    "debugger", "TD", "W", "I", "ERA", "B", "SIM", "C4", "T10", "FIX",
     "ISC", "ICN", "INP", "PIE", "T20", "RSE", "RET", "SLF", "FURB", "EXE",
     "BLE", "A", "DTZ", "LOG", "G", "C90", "PERF", "PGH", "ARG", "RUF", "ANN",
     "S", "FBT", "TRY", "DOC", "YTT", "ASYNC", "COM", "CPY", "EM", "INT", "PYI",
@@ -35,7 +35,7 @@ extend-select = [
 ignore = [
     "incorrect-blank-line-before-class", "len-test", "multi-line-summary-second-line", "too-many-public-methods", "docstring-missing-returns", "docstring-missing-exception", "missing-trailing-comma",
     "undocumented-public-module", "undocumented-public-class", "undocumented-public-method", "undocumented-public-function", "undocumented-public-package", "undocumented-public-init", "missing-trailing-period", "missing-terminal-punctuation",
-    "missing-type-function-argument", "missing-type-args", "missing-type-kwargs", "missing-return-type-undocumented-public-function", "missing-return-type-private-function", "missing-return-type-special-method", "missing-return-type-static-method", "missing-return-type-class-method", "any-type",
+    "missing-type-function-argument", "missing-type-args", "missing-type-kwargs", "missing-return-type-public-function", "missing-return-type-private-function", "missing-return-type-special-method", "missing-return-type-static-method", "missing-return-type-class-method", "any-type",
     "logging-string-concat",
     "too-many-locals", "too-many-statements", "magic-value-comparison",
     "private-member-access",
