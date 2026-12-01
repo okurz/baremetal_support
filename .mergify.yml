@@ -37,3 +37,14 @@ pull_request_rules:
     actions:
       merge:
         method: squash
+  # dependabot only rebases on conflicts, not when merely behind main
+  - name: rebase green dependabot updates behind main
+    conditions:
+      - and: *base_checks
+      - and:
+          - base=main
+          - author=dependabot[bot]
+          - "#commits-behind>0"
+    actions:
+      rebase:
+        bot_account: suse-qe-tools-mergify
